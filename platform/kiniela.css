@@ -1,0 +1,128 @@
+[data-kiniela] { --kin-field: #184c25; --kin-ink: #0b2439; --kin-edge: #2c4a50; --kin-blue: #0d6efd; }
+:is([data-kiniela],[data-lottery-lobby]) .nav-item { min-width: 0; min-height: 41px; padding-inline: 13px; border-radius: 22px; background: #141414; font-size: 13px; }
+:is([data-kiniela],[data-lottery-lobby]) .nav-item:is(:hover, [aria-expanded="true"]) { background: #27210d; }
+:is([data-kiniela],[data-lottery-lobby]) .nav-item > img, :is([data-kiniela],[data-lottery-lobby]) .nav-default-label { display: none; }
+:is([data-kiniela],[data-lottery-lobby]) .parley-nav-label, :is([data-kiniela],[data-lottery-lobby]) .parley-banners-arrow { display: inline; }
+:is([data-kiniela],[data-lottery-lobby]) .parley-nav-icon, :is([data-kiniela],[data-lottery-lobby]) .parley-account-icon { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #292307; color: #eab308; flex: none; }
+:is([data-kiniela],[data-lottery-lobby]) .account-actions [data-action="profile-menu"] { display: flex; min-width: 0; border: 0; background: transparent; padding-inline: 0; }
+:is([data-kiniela],[data-lottery-lobby]) [data-player] { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+:is([data-kiniela],[data-lottery-lobby]) [data-action="balance"] { background: #2a2a2a; min-height: 34px; }
+:is([data-kiniela],[data-lottery-lobby]) [data-action="banners"] { border-radius: 24px; text-transform: uppercase; font-size: 11px; letter-spacing: .1em; }
+
+liga-kiniela { display: block; padding: 2px 4px 28px; color: #fff; }
+.kin-scroll { height: calc(100dvh - var(--top) - var(--navigation) - 30px); min-height: 240px; overflow-y: auto; overflow-x: hidden; scrollbar-gutter: stable; }
+.kin-board {
+  min-height: 100%; padding: 14px 20px 20px; font-size: 14px;
+  background: linear-gradient(180deg, #00180500, #00180548), repeating-linear-gradient(90deg, #184d25 0 60px, #1a5529 60px 120px);
+}
+.kin-board h2, .kin-dialog h2 { margin: 0; }
+.kin-hero { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; align-items: stretch; }
+.kin-hero-left, .kin-hero-center { min-width: 0; display: grid; }
+.kin-hero-left { grid-template-rows: 1fr auto; justify-items: center; gap: 14px; }
+.kin-hero-center { gap: 10px; padding-top: 4px; }
+.kin-logo { width: 75px; height: 84px; object-fit: contain; align-self: start; filter: drop-shadow(0 3px 4px #041e0a9e); }
+.kin-panel { width: 100%; min-width: 0; text-align: center; overflow: hidden; border: 1px solid var(--kin-edge); border-radius: 9px; background: linear-gradient(#152432,#111d2a); box-shadow: 0 5px 10px #09261172; }
+.kin-panel h2 { min-height: 37px; display: grid; place-content: center; padding: 4px; background: #0d1925; color: #9cc2e3; text-transform: uppercase; font-size: 14px; letter-spacing: .035em; }
+.kin-panel > strong { min-height: 50px; display: grid; place-content: center; padding: 4px 8px; }
+.kin-timer > strong { font-size: 25px; font-weight: 850; letter-spacing: .045em; font-variant-numeric: tabular-nums; }
+.kin-prize { border-color: #7a5616; background: linear-gradient(#19222e,#121a25); }
+.kin-prize h2 { background: #17181f; color: #ffd454; border-bottom: 1px solid #493c35; }
+.kin-prize > strong { min-height: 52px; font-size: clamp(19px, 2.1vw, 28px); font-weight: 900; letter-spacing: .025em; color: #ffde79; text-shadow: 0 1px #bc720f; }
+.kin-edition { display: grid; grid-template-columns: 3fr 2fr; }
+.kin-edition > strong { min-height: 46px; font-weight: 760; }
+.kin-edition > strong span { padding: 4px 10px; color: #2cdb8a; background: #123336; border: 1px solid #276257; border-radius: 4px; white-space: nowrap; }
+.kin-hero-actions { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); align-content: center; gap: 12px; }
+.kin-hero-actions button { min-height: 59px; display: flex; align-items: center; justify-content: center; gap: 8px; text-transform: uppercase; font-size: 19px; font-weight: 850; letter-spacing: .02em; border-radius: 8px; color: #fff; background: #0c2338; border: 1px solid #147aff; box-shadow: 0 5px 9px #102c12a0; }
+.kin-hero-actions button:hover { filter: brightness(1.16); }
+.kin-hero-actions [data-kin="champions"] { color: #8b1416; background: #f6deb2; border-color: #d6b77d; }
+.kin-hero-actions [data-kin="champions"] span { font-size: 33px; transform: rotate(14deg); }
+
+.kin-recent { margin-block: 16px 20px; }
+.kin-recent-heading { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 5px 10px; margin-bottom: 14px; }
+.kin-recent-heading h2 { padding: 5px 12px; color: #fff; background: #0a2b38; border-left: 4px solid #254c5b; border-radius: 6px; text-transform: uppercase; font-size: 14px; letter-spacing: .02em; }
+.kin-recent-heading > span { font-size: 13px; }
+.kin-tickets { display: flex; align-items: stretch; gap: 11px; margin-inline: -20px; padding: 1px 36px; overflow-x: auto; scrollbar-width: none; }
+.kin-tickets::-webkit-scrollbar { display: none; }
+.kin-tickets button { flex: 0 0 149px; display: grid; gap: 2px; min-height: 81px; padding: 9px 12px; text-align: left; background: #09263e; border: 1px solid #20464a; border-top: 2px solid #275071; border-radius: 8px; color: #e4edf6; }
+.kin-tickets button:nth-child(even) { background: #10202d; border-top-color: #2a4851; }
+.kin-tickets button:hover { background: #153956; border-color: #63a6df; }
+.kin-tickets small { font-size: 10px; font-weight: 850; text-transform: uppercase; }
+.kin-tickets strong { font-size: 15px; }
+.kin-dots { display: flex; gap: 2px; align-items: end; padding-bottom: 1px; }
+.kin-dots i { height: 6px; width: 10px; border-radius: 6px; background: #368ee7; }
+.kin-dots i[data-side="E"] { background: #f0c947; }
+.kin-dots i[data-side="A"] { background: #d9504d; }
+
+.kin-side { width: min(100%, calc((100% - 16px) / 3)); }
+.kin-side > button { width: 100%; text-align: left; }
+.kin-side [data-kin="results"] { display: grid; gap: 5px; border-radius: 10px; padding: 9px 16px 12px; min-height: 70px; margin-bottom: 12px; background: linear-gradient(#162635,#111c29); border: 1px solid #486162; box-shadow: 0 3px 9px #123619; }
+.kin-side [data-kin="results"] span { font-size: 12px; color: #ccdef0; }
+.kin-side [data-kin="results"] strong { text-transform: uppercase; font-size: 14px; font-weight: 850; letter-spacing: .025em; }
+.kin-heading { padding: 5px 8px; min-height: 32px; display: grid; place-content: center; border-radius: 6px; background: var(--kin-blue); color: #fff; text-transform: uppercase; text-align: center; font-size: 15px; font-weight: 800; }
+.kin-side [data-kin="edition"] { display: grid; margin-block: 4px 11px; min-height: 92px; align-content: center; padding: 7px 13px; border: 1px solid #4595ee; border-left-width: 4px; border-radius: 9px 9px 0 0; background: linear-gradient(90deg,#103e7d,#0e2a48); box-shadow: 0 0 8px #3599db4f; }
+.kin-side [data-kin="edition"] small { text-transform: uppercase; color: #d2e5ff; font-size: 10px; font-weight: 700; }
+.kin-side [data-kin="edition"] strong { font-size: 12px; margin-bottom: 2px; }
+.kin-rules { margin-block: 4px; border: 1px solid #547286; border-radius: 6px; background: #0a263e; }
+.kin-rules summary { display: block; list-style: none; cursor: pointer; text-align: center; padding: 10px; font-size: 15px; font-weight: 800; }
+.kin-rules summary::-webkit-details-marker { display: none; }
+.kin-rules p { padding-inline: 12px; font-size: 13px; }
+
+.kin-play .kin-heading { margin-bottom: 4px; }
+.kin-match { display: grid; grid-template-columns: 8.333% 30.5% minmax(0,1fr); gap: 0; min-height: 58px; margin-bottom: 3px; background: #d9dbdc; color: #10151a; }
+.kin-match:nth-of-type(even) { background: #b9bec1; }
+.kin-number { display: grid; place-content: center; background: #09263d; color: #fff; font-weight: 800; }
+.kin-match-meta { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 4px; padding: 5px 7px 5px 10px; text-align: center; }
+.kin-match-meta > div { display: grid; gap: 2px; font-size: 13px; }
+.kin-match-meta [data-kin="fixture"] { align-self: start; margin-top: 1px; display: grid; place-content: center; width: 20px; height: 20px; padding: 0; border: 0; border-radius: 50%; background: #25465c; color: #fff; font-weight: 850; }
+.kin-outcomes { display: grid; grid-template-columns: 42px minmax(0, 2.3fr) minmax(30px, 1fr) minmax(0, 2.3fr) 42px; align-items: stretch; gap: 4px; padding-block: 4px; }
+.kin-crest { width: 38px; height: 38px; object-fit: contain; align-self: center; justify-self: center; }
+.kin-outcomes button { padding: 4px; border: 0; min-height: 50px; border-radius: 6px; background: #6d767e; color: #fff; font-size: 15px; font-weight: 800; }
+.kin-outcomes button:hover { background: #36587a; }
+.kin-outcomes button[aria-pressed="true"] { background: #0960c2; box-shadow: inset 0 0 0 2px #6bbbff; }
+.kin-summary { display: flex; align-items: center; justify-content: end; flex-wrap: wrap; gap: 8px; border: 1px solid #36604a; border-radius: 7px; padding: 9px; color: #fff; background: #132e27; }
+.kin-summary > div { margin-right: auto; }
+.kin-summary button, .kin-dialog button[data-kin] { border: 1px solid #398aff; border-radius: 6px; padding: 7px 12px; background: #0b62cf; color: #fff; font-weight: 700; }
+.kin-menu-float { position: fixed; bottom: 50px; right: 38px; min-height: 47px; padding: 0 18px; border-radius: 15px; border: 1px solid #227fcd; background: #0a3456; color: #fff; text-transform: uppercase; font-weight: 850; box-shadow: 0 5px 16px #07182688; z-index: 3; }
+.kin-dock { background: #cf9b00; }
+.kin-dialog { color: #f5faff; width: min(480px, calc(100% - 24px)); border: 1px solid #375e7b; border-radius: 10px; padding: 0; background: #10263c; }
+.kin-dialog::backdrop { background: #0009; }
+.kin-dialog-head { display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; border-bottom: 1px solid #375e7b; }
+.kin-dialog-head h2 { font-size: 16px; }
+.kin-dialog-head button { background: transparent; border: 0; border-radius: 5px; color: #fff; font-size: 22px; }
+.kin-dialog-body { padding: 14px; }
+.kin-dialog-menu { display: grid; gap: 8px; }
+.kin-ticket-detail { display: grid; gap: 6px; padding: 0; margin: 0 0 12px; list-style: none; }
+.kin-ticket-detail li { display: flex; justify-content: space-between; gap: 8px; padding: 6px 9px; border-radius: 4px; background: #182e46; }
+.kin-ticket-detail strong { text-align: right; }
+@media (max-width: 980px) {
+  .kin-hero { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kin-hero-actions { grid-column: 1 / -1; }
+  .kin-side { width: min(100%, 680px); }
+}
+@media (max-width: 760px) {
+  .kin-board { padding: 10px 9px 20px; }
+  .kin-tickets { margin-inline: -9px; padding-inline: 9px; }
+  .kin-menu-float { right: 19px; bottom: 33px; min-height: 39px; padding-inline: 10px; }
+  .kin-dock { display: none; }
+  .kin-match { grid-template-columns: 34px minmax(0,1fr); }
+  .kin-match-meta { min-height: 49px; }
+  .kin-outcomes { grid-column: 1 / -1; padding-inline: 3px; grid-template-columns: 28px minmax(0,2.3fr) minmax(26px,1fr) minmax(0,2.3fr) 28px; }
+  .kin-crest { width: 27px; height: 27px; }
+  .kin-outcomes button { font-size: 12px; min-height: 40px; }
+  .kin-summary { padding-bottom: 44px; }
+}
+@media (max-width: 460px) {
+  .kin-hero { gap: 8px; }
+  .kin-hero-left { grid-template-rows: 1fr auto; gap: 6px; }
+  .kin-hero-center { gap: 6px; }
+  .kin-logo { width: 49px; height: 56px; }
+  .kin-panel h2 { min-height: 28px; font-size: 10px; }
+  .kin-timer > strong, .kin-prize > strong { min-height: 33px; font-size: 14px; padding-inline: 3px; }
+  .kin-edition { grid-template-columns: 1fr; }
+  .kin-edition h2:nth-child(2) { display: none; }
+  .kin-edition > strong { min-height: 23px; font-size: 10px; padding: 1px 3px; }
+  .kin-edition > strong span { padding: 1px 5px; }
+  .kin-hero-actions button { min-height: 41px; font-size: 14px; }
+  .kin-hero-actions [data-kin="champions"] span { font-size: 22px; }
+  .kin-recent-heading > span { text-align: center; }
+}

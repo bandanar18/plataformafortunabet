@@ -1,0 +1,103 @@
+:root {
+  color-scheme: dark;
+  scrollbar-gutter: stable;
+  --oro: #ffd700;
+  --fondo: #0e0e0e;
+  --panel: #1a1a1a;
+}
+
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--oro); outline-offset: 3px; }
+.skip { position: fixed; z-index: 10000; top: 8px; left: 8px; padding: 8px 12px; background: var(--oro); color: #111; transform: translateY(-150%); }
+.skip:focus { transform: none; }
+body:has(dialog[open]) { overflow: hidden; }
+header .logo .local-wordmark { display: block; width: 300px; height: 60px; max-width: 100%; object-fit: contain; }
+footer > .position-bottom.placeholder-image { visibility: hidden; }
+.missing { margin: 70px auto; width: min(90%, 1000px); }
+.missing a { color: var(--oro); }
+
+.campaign-pair { display: flex; flex: 0 1 578px; gap: 18px; min-width: 0; }
+.campaign-pair > * { flex: 1 1 0; width: min(100%, 280px); height: 450px; min-width: 0; }
+.campaign-poster {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-items: center;
+  overflow: hidden;
+  gap: 6px;
+  padding: clamp(10px, 2vw, 22px);
+  color: var(--oro);
+  background:
+    linear-gradient(154deg, #e0b70057 0 1%, transparent 22% 72%, #6c4c01),
+    radial-gradient(ellipse at 45% 20%, #2f320f, #080909 68%);
+  border-radius: 15px;
+  border: 1px solid #bc972964;
+  text-align: center;
+  text-transform: uppercase;
+}
+.campaign-poster svg { position: absolute; z-index: -1; inset: 0; width: 100%; height: 82%; color: #e0b124; opacity: .8; }
+.campaign-poster strong { font: 900 clamp(21px, 2.7vw, 40px)/.98 Montserrat-ExtraBold, Arial Black, sans-serif; letter-spacing: -.045em; text-shadow: 0 2px 6px #000; max-width: 100%; overflow-wrap: anywhere; }
+.campaign-poster span { color: #e7c84e; font-size: clamp(10px, 1.4vw, 16px); }
+home-page-principal-section section:has(.campaign-pair) { height: auto; min-height: 486px; width: min(95%, 1202px); padding: 22px 0 14px; gap: 12px; justify-content: center; }
+home-page-principal-section section:has(.campaign-pair) .text-container { width: 430px; flex: 0 0 430px; }
+home-page-demo-section .campaign-poster { width: min(100%, 1100px); height: auto; aspect-ratio: 11/4; margin-inline: auto; justify-content: center; align-items: flex-start; padding-left: 8%; }
+home-page-demo-section .campaign-poster svg { width: 50%; left: auto; right: 0; height: 100%; }
+home-page-cripto-section .campaign-poster { width: 300px; height: 450px; }
+.side-image-container .campaign-poster { height: 100%; min-height: 700px; }
+.register-brand { width: min(100%, 220px); height: auto; }
+main > :is(app-landing-sport, app-landing-parley, app-landing-horse-racing, app-landing-lottery) .image-container .campaign-poster { width: min(100%, 390px); aspect-ratio: 390/550; }
+.background-image-container > .campaign-poster { width: min(100%, 390px); aspect-ratio: 390/550; }
+iframe { border: 0; background: #222; max-width: 100%; }
+
+.local-select { max-width: 100%; width: 100%; border: 0; background: #333; color: white; font: inherit; padding: 4px; cursor: pointer; }
+.register-form .password-reveal { position: absolute; z-index: 1; inset: 0 0 0 auto; width: 44px; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.register-form .password-reveal .input_icon { pointer-events: none; }
+.local-status { color: var(--oro); text-align: center; padding: 8px 0; }
+app-collapsible button[aria-expanded="true"] .icon { transform: rotate(180deg); }
+app-collapsible .content:not([hidden]) { height: auto; opacity: 1; }
+[role="tab"] { cursor: pointer; }
+.local-support { position: fixed; right: 14px; bottom: 0; display: grid; justify-items: end; gap: 8px; z-index: 20; font: 14px/1.4 Arial, sans-serif; }
+.local-support > button { width: clamp(145px, 18vw, 200px); padding: 10px 14px; border: 0; border-radius: 10px 10px 0 0; background: #ff9900; color: #302311; cursor: pointer; text-align: left; }
+.local-help { max-width: 270px; display: grid; gap: 9px; padding: 16px; border-radius: 8px; background: #fff; color: #222; }
+.local-help a, .local-help button { width: fit-content; color: #222; }
+.local-help button { padding: 0; background: transparent; border: 0; text-decoration: underline; cursor: pointer; }
+.local-snow { position: fixed; inset: 0; pointer-events: none; z-index: 25; overflow: hidden; }
+.local-snow span { position: absolute; top: -24px; left: var(--x); color: #fff; opacity: .42; font-size: var(--size); animation: drift var(--duration) linear var(--delay) infinite; }
+@keyframes drift { to { transform: translate(32px, calc(100vh + 27px)); } }
+@media (prefers-reduced-motion: reduce) { .local-snow { display: none; } }
+
+dialog { max-width: none; max-height: none; margin: auto; border: 0; padding: 0; color: white; }
+dialog::backdrop { background: #000c; }
+dialog.login-dialog { inset: 0; width: 100%; height: 100%; background: transparent; }
+.login-dialog .modal-overlay { position: absolute; height: 100%; overflow: auto; padding: 10px; }
+.login-dialog .modal-container { max-height: calc(100dvh - 20px); overflow: auto; }
+.modal-brand img { width: 175px; height: 35px; object-fit: contain; }
+.local-captcha { width: min(100%, 300px); margin: auto; padding: 16px 10px; border: 1px solid #686868; border-radius: 3px; background: #262626; color: #ddd; font-size: 12px; text-align: center; }
+dialog.info-dialog { width: min(580px, calc(100% - 26px)); max-height: calc(100% - 26px); background: var(--panel); border: 2px solid #cb9700; border-radius: 5px; }
+.local-panel { padding: 40px 10px 10px; }
+.local-panel h2 { margin: 0 0 10px; text-align: center; color: var(--oro); }
+.local-close { position: absolute; top: 4px; right: 8px; border: 0; background: transparent; color: #cb9700; font-size: 30px; line-height: 1; cursor: pointer; }
+.local-promo-link { display: block; text-decoration: none; }
+.local-promo-link img { display: block; width: 100%; max-height: 75dvh; object-fit: contain; border-radius: 5px; }
+.promo-dialog { margin-top: min(10vh, 80px); }
+.promo-dialog .local-panel h2 { position: absolute; clip-path: inset(50%); }
+.promo-dialog .campaign-poster { aspect-ratio: 556/466; border-radius: 5px; }
+.promo-dialog .campaign-poster strong { font-size: clamp(33px, 6vw, 82px); }
+
+@media (max-width: 900px) {
+  home-page-principal-section section:has(.campaign-pair) .text-container { flex-basis: 42%; width: auto; }
+  .campaign-pair > * { height: 340px; }
+}
+
+@media (max-width: 768px) {
+  header .logo .local-wordmark { width: 220px; height: 35px; }
+  home-page-principal-section section:has(.campaign-pair) { width: 100%; min-height: 0; flex-direction: column; padding-top: 28px; gap: 24px; }
+  home-page-principal-section section:has(.campaign-pair) .text-container { width: 100%; }
+  .campaign-pair { flex: auto; width: calc(100% - 18px); gap: 12px; }
+  .campaign-pair > * { width: 50%; height: 250px; }
+  home-page-demo-section .campaign-poster { width: calc(100% - 18px); }
+  home-page-cripto-section .campaign-poster { width: min(90vw, 300px); height: 300px; }
+  .side-image-container .campaign-poster { min-height: 270px; }
+}

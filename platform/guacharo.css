@@ -1,0 +1,206 @@
+[data-lottery-lobby]:has(guacharo-game) { --top: 60px; --navigation: 58px; }
+guacharo-game { display: block; padding: 1px 4px 12px; }
+.gua-board { display: grid; grid-template-columns: minmax(190px, 296fr) minmax(0, 1032fr) minmax(240px, 449fr);
+  gap: 25px; padding: 10px clamp(14px, 2.25vw, 43px) 68px; min-height: calc(100vh - 130px);
+  background: linear-gradient(#e9e9e9, #fdfdfd 60px); color: #191919; font: 14px/1.28 system-ui, sans-serif; }
+.gua-board button, .gua-board a { touch-action: manipulation; }
+.gua-blue { display: inline-flex; align-items: center; justify-content: center; gap: 4px; padding: 6px 12px;
+  min-height: 30px; color: #fff; background: #2d73a8; border: 1px solid #246caa; border-radius: 3px; font-size: 13px; }
+.gua-blue:hover { background: #215983; }
+.gua-red { min-height: 34px; padding: 4px 12px; border: 2px solid #030303; border-radius: 8px; background: #ff0805; color: #fff; }
+.gua-red:hover { background: #d91005; }
+.gua-schedule { text-align: center; }
+.gua-schedule > a { min-height: 34px; font-size: 14px; }
+.gua-logo { display: block; margin: 16px auto 12px; }
+.gua-schedule h2 { margin: 0 0 10px; font-size: 14px; font-weight: 650; color: #e53718; text-transform: uppercase; }
+.gua-hours { display: grid; gap: 3px; border: 2px solid #fa451e; padding: 2px; border-radius: 15px; overflow: hidden; }
+.gua-hours button { min-height: 36px; display: flex; justify-content: center; align-items: center; gap: 4px; padding: 0 4px;
+  border: 0; border-radius: 0; background: #ff0805; color: white; font-weight: 750; opacity: 1; }
+.gua-hours button:first-child { border-radius: 11px 11px 0 0; }
+.gua-hours button:last-child { border-radius: 0 0 11px 11px; }
+.gua-hours button:is([aria-pressed=true],:not(:disabled):hover) { background: #aa1e0d; }
+.gua-hours button[aria-pressed=true] { box-shadow: inset 0 0 0 2px #ffb12d; }
+.gua-draw { padding: 0 6px 1px; border-radius: 12px; background: #ff8100; font-size: 13px; }
+.gua-center, .gua-ticket { min-width: 0; }
+.gua-controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); justify-items: center; align-items: start; gap: 8px; margin-bottom: 31px; }
+.gua-controls [data-gua="history"] { margin-left: min(4.6vw, 88px); }
+.gua-controls .gua-red { min-width: 160px; }
+.gua-zero, .gua-grid { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); column-gap: clamp(5px, 1.04vw, 20px); row-gap: 11px; }
+.gua-zero { margin-bottom: 11px; }
+.gua-zero .gua-animal:first-child { grid-column: 5; }
+.gua-animal { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; align-content: start; min-width: 0; padding: 0 0 1px; gap: 4px; background: transparent; border: 0; color: #b53b04; font-size: clamp(8px, .63vw, 12px); font-weight: 550; text-align: center; line-height: 14px; }
+.gua-animal span { max-width: 100%; overflow-wrap: anywhere; }
+.gua-animal img { width: 100%; height: auto; aspect-ratio: 1; }
+.gua-animal:hover img { outline: 2px solid #ed931a; }
+.gua-animal[aria-pressed=true] img { outline: 3px solid #f34221; outline-offset: -3px; }
+.gua-animal[aria-pressed=true] span { color: #a62d15; text-decoration: underline; }
+.gua-rules { margin: 8px 0 0; text-align: center; color: #19516a; }
+.gua-ticket-head { display: flex; justify-content: space-between; padding: 8px 15px; min-height: 50px; background: #f23e20; color: #fff; border-radius: 8px; font-size: 13px; font-weight: 750; }
+.gua-ticket-head > span:last-child { text-align: right; }
+.gua-ticket-body { display: flex; flex-direction: column; min-height: 455px; margin-top: 5px; border: 1px solid #f6512e; border-radius: 9px; background: #fcfbf4; padding: 6px 10px; color: #aa2c10; }
+.gua-ticket-entries { flex: 1; max-height: 370px; overflow: auto; padding-inline: 7px; }
+.gua-ticket-entries ul, .gua-history { padding: 0; list-style: none; }
+.gua-ticket-entries li, .gua-history li { padding: 5px 0; border-bottom: 1px solid #f2d2c6; }
+.gua-ticket-entries li { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.gua-ticket-entries button { border: 0; background: transparent; color: #a82a1c; font-size: 18px; }
+.gua-stake { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px; padding: 7px 5px; }
+.gua-stake input { width: 115px; background: white; color: #151515; border: 1px solid #e17450; color-scheme: light; }
+.gua-ticket-total { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: center; font-size: 13px; font-weight: 650; padding-left: 7px; margin-top: auto; }
+.gua-ticket-total > span:last-child { background: #f64322; color: white; text-align: right; padding: 7px 8px; line-height: 1.18; border-radius: 8px; }
+.gua-generate { display: block; width: 100%; margin-top: 5px; text-transform: uppercase; font-weight: 800; }
+.gua-status { color: #912817; font-size: 13px; }
+.gua-status:empty { display: none; }
+.gua-dock { background: #cf9b00; top: 36%; }
+.gua-guacharo {
+  --gua-red: #ff0000;
+  --gua-border: #ff451f;
+  background: linear-gradient(#e9e9e9, #fff 60px);
+}
+.gua-guacharo :is(.gua-hours button, .gua-red) { background: var(--gua-red); }
+.gua-guacharo .gua-hours button:is([aria-pressed="true"], :not(:disabled):hover),
+.gua-guacharo .gua-red:hover { background: #b91e0b; }
+.gua-guacharo :is(.gua-hours, .gua-ticket-body) { border-color: var(--gua-border); }
+.gua-guacharo .gua-ticket-head { background: #f04323; }
+.gua-guacharo .gua-ticket-body { background: #fffef8; color: #f04323; }
+.gua-guacharo .gua-ticket-total { gap: 3px; }
+.gua-guacharo .gua-ticket-total > span:last-child { background: #f34423; }
+.gua-guacharo .gua-rules { font-size: 15px; }
+.gua-guacharo .gua-dock { background: #d5a000; color: #ffe074; }
+@media (min-width: 1500px) {
+  .gua-guacharo {
+    padding-inline: clamp(34px, 2.28vw, 43px);
+    grid-template-columns: minmax(0, 290fr) minmax(0, 1012fr) minmax(0, 440fr);
+    gap: 24px;
+  }
+  .gua-guacharo .gua-logo { margin-bottom: 14px; }
+  .gua-guacharo .gua-schedule h2 { font-weight: 550; }
+  .gua-guacharo .gua-hours button { font-size: 15px; min-height: 36.25px; }
+  .gua-guacharo .gua-controls { margin-bottom: 32px; }
+  .gua-guacharo .gua-controls .gua-red { min-width: 156px; }
+  .gua-guacharo :is(.gua-zero, .gua-grid) { column-gap: clamp(12px, .96vw, 18px); }
+  .gua-guacharo .gua-grid { row-gap: 11px; }
+  .gua-guacharo .gua-zero { margin-bottom: 11px; }
+  .gua-guacharo .gua-rules { margin-top: 11px; }
+  .gua-guacharo .gua-dock { top: calc(36% - 3px); width: 48px; }
+  .gua-guacharo .gua-dock :is(button, summary) { width: 100%; height: 41px; }
+}
+.gua-dialog { width: min(620px, calc(100% - 24px)); max-height: calc(100dvh - 28px); padding: 0; border-radius: 10px; border: 1px solid #e75037; background: #fcfbf4; color: #643226; color-scheme: light; }
+.gua-dialog::backdrop { background: #000a; }
+.gua-dialog-head { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; padding: 8px 12px; background: #e54022; color: #fff; }
+.gua-dialog-head h2 { margin: 0; font-size: 16px; }
+.gua-dialog-head button { border: 0; background: transparent; color: white; font-size: 23px; }
+.gua-dialog-body { padding: 12px; }
+.gua-dialog a { color: #215983; text-decoration: underline; }
+.gua-wheel { display: grid; grid-template-columns: repeat(auto-fit, minmax(53px, 1fr)); gap: 8px; }
+.gua-millionaire { background: linear-gradient(#d9b65a, #efc964 55px, #ecc761); min-height: calc(100vh - 173px); padding-bottom: 51px; }
+.gua-millionaire .gua-schedule h2 { color: #fff; }
+.gua-millionaire .gua-hours { border-color: #78521e; background: #fffaf0; }
+.gua-millionaire .gua-hours button, .gua-millionaire .gua-ticket-head,
+.gua-millionaire .gua-ticket-total > span:last-child, .gua-millionaire .gua-generate { background: #8b4f1a; }
+.gua-millionaire .gua-hours button:is([aria-pressed="true"], :not(:disabled):hover),
+.gua-millionaire .gua-generate:hover { background: #63370f; }
+.gua-millionaire .gua-ticket-body { border-color: #8b4f1a; }
+.gua-millionaire .gua-ticket-total { color: #704113; }
+.gua-millionaire .gua-controls { margin-bottom: 28px; }
+.gua-millionaire .gua-controls [data-gua="history"] { margin-left: min(4.6vw, 88px); }
+.gua-pleno { border: 0; padding: 0; background: transparent; width: 162px; max-width: 100%; margin-top: 2px; }
+.gua-pleno img { display: block; width: 100%; height: auto; }
+.gua-pleno:hover { filter: brightness(1.12); }
+.gua-millionaire .gua-animal-board { margin-inline: -10px; padding: 21px 18px 14px; border-radius: 15px; border: 4px solid #df9829; background: #fdfdfd; }
+.gua-millionaire .gua-zero, .gua-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.gua-millionaire .gua-zero { margin-bottom: 8px; }
+.gua-row + .gua-row { margin-top: 14px; }
+.gua-millionaire .gua-animal { display: flex; flex-direction: column; align-items: center; min-width: 0; width: max-content; min-height: 119px; gap: 4px; color: #111; padding: 0; }
+.gua-millionaire .gua-zero .gua-animal { min-height: 115px; }
+.gua-millionaire .gua-animal img { width: 85px; height: 85px; mix-blend-mode: multiply; }
+.gua-millionaire .gua-animal span { padding: 6px 7px; min-width: 85px; line-height: 14px; white-space: nowrap; border-radius: 20px; background: #eaeaea; text-decoration: none; }
+.gua-millionaire .gua-animal[aria-pressed=true] span { background: #8b4f1a; color: #fff; }
+.gua-millionaire .gua-rules { color: #624310; margin-top: 6px; }
+.gua-footer { display: grid; place-items: center; border-top: 20px solid #fff; background: #232323; }
+.gua-chaima .gua-logo { margin-bottom: 16px; }
+.gua-chaima .gua-controls { min-height: 34px; }
+.gua-panda { background: linear-gradient(#06337e, #003894 56px); min-height: calc(100dvh - 154px); }
+.gua-panda .gua-logo { margin-bottom: 16px; }
+.gua-panda .gua-schedule h2 { color: white; }
+.gua-panda .gua-hours { background: #fff; border-color: #fff4bc; gap: 2px; }
+.gua-panda .gua-hours button { background: #b78017; font-size: 14px; min-height: 37px; }
+.gua-panda .gua-hours button:is([aria-pressed="true"], :not(:disabled):hover) { background: #80530d; }
+.gua-panda .gua-draw { white-space: nowrap; }
+.gua-panda .gua-ticket-head { background: #b78017; border: 2px solid white; border-radius: 5px; }
+.gua-panda .gua-ticket-body { margin-top: 10px; min-height: 454px; background: #fff; border-color: #0850a5; color: #143d4c; }
+.gua-panda .gua-ticket-total > span:last-child { background: #05469e; }
+.gua-panda .gua-generate { margin-top: 10px; background: #05469e; border: 3px solid #a16713; min-height: 32px; }
+.gua-panda .gua-generate:hover { background: #0759bf; }
+.gua-panda .gua-controls { min-height: 34px; margin-bottom: 27px; }
+.gua-panda .gua-pleno { width: 160px; }
+.gua-panda .gua-animal-board { width: min(100%, 955px); margin-inline: auto; }
+.gua-panda :is(.gua-zero,.gua-grid) { column-gap: 12px; row-gap: 10px; }
+.gua-panda .gua-zero { margin-bottom: 6px; }
+.gua-panda .gua-animal { padding: 0; border-radius: 5px; }
+.gua-panda .gua-grid .gua-animal:nth-child(-n+40) { min-height: 91px; }
+.gua-panda .gua-animal span { display: none; }
+.gua-panda .gua-animal[aria-pressed="true"] img { outline-color: #ffd359; border-radius: 5px; }
+.gua-panda-last { margin-top: 10px; }
+.gua-panda-last .gua-animal { width: min(84px, calc((100% - 48px) / 5)); }
+.gua-panda .gua-rules { color: #c5ceca; }
+.gua-panda-footer { border-top: 0; }
+.gua-tripleta { --tripleta-wine: #713231; }
+.gua-tripleta .gua-logo { margin-top: 27px; }
+.gua-tripleta .gua-controls { min-height: 45px; margin-bottom: 33px; }
+.gua-tripleta .gua-controls [data-gua="history"] { margin-top: 10px; min-height: 34px; width: min(233px, 90%); }
+.gua-tripleta .gua-ticket-head, .gua-tripleta .gua-ticket-total > span:last-child,
+.gua-tripleta .gua-generate, .gua-tripleta .gua-controls [data-gua="history"] { background: var(--tripleta-wine); }
+.gua-tripleta .gua-generate, .gua-tripleta .gua-controls [data-gua="history"] { border: 2px solid #192010; border-radius: 8px; }
+.gua-tripleta .gua-ticket-body { border-color: var(--tripleta-wine); color: var(--tripleta-wine); }
+.gua-tripleta .gua-animal-board { width: min(100%, 958px); margin-inline: auto; }
+.gua-tripleta :is(.gua-zero, .gua-grid) { column-gap: 12px; row-gap: 15px; }
+.gua-tripleta .gua-zero { margin-bottom: 4px; }
+.gua-tripleta .gua-animal { color: var(--tripleta-wine); }
+.gua-tripleta .gua-animal img { border-radius: 50%; }
+.gua-tripleta .gua-animal[aria-pressed="true"] img { outline-color: var(--tripleta-wine); }
+.gua-tripleta-last { margin-top: 15px; }
+.gua-tripleta-last .gua-animal { width: min(85px, calc((100% - 60px) / 6)); }
+.gua-tripleta .gua-rules { margin-top: 32px; font-size: clamp(14px, 1vw, 18px); }
+[data-platform-view="tripleta-la-granjita"] .gua-dock { top: 50%; width: 48px; }
+[data-platform-view="tripleta-la-granjita"] .gua-dock :is(button, summary) { width: 100%; height: 41px; }
+[data-platform-view="panda-plus"] .gua-dock { top: 40%; width: 48px; }
+[data-platform-view="panda-plus"] .gua-dock :is(button, summary) { width: 100%; height: 38px; }
+@media (min-width: 1500px) {
+  .gua-grid .gua-animal span { max-width: none; white-space: nowrap; }
+}
+@media (max-width: 1300px) {
+  .gua-board { grid-template-columns: minmax(145px, 230fr) minmax(0, 780fr) minmax(190px, 340fr); gap: 14px; }
+  .gua-millionaire .gua-animal-board { margin-inline: 0; padding-inline: 8px; }
+}
+@media (max-width: 900px) {
+  .gua-board { grid-template-columns: minmax(132px, 1fr) minmax(0, 3fr); }
+  .gua-ticket { grid-column: 1 / -1; }
+  .gua-ticket-body { min-height: 230px; }
+  .gua-grid, .gua-zero { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .gua-zero .gua-animal:first-child { grid-column: 3; }
+  .gua-panda .gua-grid .gua-animal:nth-child(-n+40) { min-height: 0; }
+}
+@media (max-width: 570px) {
+  [data-lottery-lobby]:has(guacharo-game) { --top: 54px; --navigation: 0px; }
+  .gua-board { grid-template-columns: minmax(0, 1fr); gap: 15px; padding-inline: 10px; }
+  .gua-logo { margin-block: 8px; }
+  .gua-hours { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .gua-hours button { font-size: 11px; flex-wrap: wrap; min-height: 40px; }
+  .gua-hours button:last-child { grid-column: 1 / -1; min-height: 32px; }
+  .gua-draw { font-size: 10px; }
+  .gua-controls { margin-bottom: 14px; }
+  .gua-controls [data-gua="history"] { margin-left: 0; }
+  .gua-chaima .gua-controls { grid-template-columns: 1fr; }
+  .gua-controls .gua-red { min-width: min(100%, 135px); }
+  .gua-grid, .gua-zero { column-gap: 6px; }
+  .gua-animal { font-size: 9px; }
+  .gua-millionaire .gua-controls [data-gua="history"] { margin-left: 0; }
+  .gua-millionaire .gua-animal img { width: 55px; height: 55px; }
+  .gua-millionaire .gua-animal span { min-width: 55px; }
+  .gua-millionaire .gua-animal, .gua-millionaire .gua-zero .gua-animal { min-height: 0; }
+  .gua-row + .gua-row { margin-top: 12px; }
+  .gua-panda .gua-hours button { font-size: 11px; }
+  .gua-panda .gua-draw { max-width: 100%; white-space: normal; }
+  .gua-tripleta .gua-controls { margin-bottom: 14px; }
+  .gua-tripleta .gua-rules { margin-top: 20px; }
+}

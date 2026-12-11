@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="field" viewBox="0 0 320 420">
+    <path d="M-24 392 320 82v312H-24Z" fill="#101925" opacity=".17"/>
+    <g fill="none" stroke="currentColor" opacity=".35" stroke-width="2">
+      <path d="M19 58h282v304H19zM19 210h282"/>
+      <circle cx="160" cy="210" r="54"/>
+      <path d="M91 58v58h138V58M91 362v-58h138v58"/>
+    </g>
+    <circle cx="160" cy="210" r="89" fill="#101925"/>
+    <circle cx="160" cy="210" r="75" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 8"/>
+    <path fill="currentColor" d="m156 151 34 24-12 39h-44l-13-37 35-26Zm53 39 18 26-14 32-35 8 13-31 18-35Zm-98 1 13 34 17 32-32-8-18-33 20-25Zm35 53h30l12 30-27 12-26-12 11-30Z"/>
+  </symbol>
+  <symbol id="racing" viewBox="0 0 320 420">
+    <g fill="none" stroke="currentColor" opacity=".27" stroke-width="2">
+      <ellipse cx="165" cy="211" rx="118" ry="156" transform="rotate(29 165 211)"/>
+      <ellipse cx="165" cy="211" rx="96" ry="137" transform="rotate(29 165 211)"/>
+      <ellipse cx="165" cy="211" rx="74" ry="116" transform="rotate(29 165 211)"/>
+    </g>
+    <path d="m78 304 25-78 47-42 12-58 32-22-2 39 31 21 25 49-16 20-36-11-30-13-13 25 16 70H78Z" fill="#101925"/>
+    <path d="m121 287 22-53 12-35 25-12 44 29M174 150l-39 40-28 19" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="203" cy="176" r="5" fill="currentColor"/>
+    <path d="M60 306h142M83 322h87" stroke="#101925" stroke-width="4"/>
+  </symbol>
+  <symbol id="draw" viewBox="0 0 320 420">
+    <g stroke="currentColor" fill="none" opacity=".4">
+      <path d="M0 100h320M0 155h320M0 210h320M0 265h320M0 320h320M50 30v360M105 30v360M160 30v360M215 30v360M270 30v360"/>
+    </g>
+    <circle cx="111" cy="168" r="58" fill="#101925"/>
+    <circle cx="202" cy="244" r="77" fill="#101925" stroke="currentColor" stroke-width="3"/>
+    <circle cx="202" cy="244" r="63" fill="none" stroke="currentColor" stroke-dasharray="3 6"/>
+    <g fill="currentColor" text-anchor="middle" font-family="sans-serif" font-weight="900">
+      <text x="111" y="185" font-size="49">07</text>
+      <text x="202" y="268" font-size="68">23</text>
+    </g>
+  </symbol>
+  <symbol id="cards" viewBox="0 0 320 420">
+    <circle cx="160" cy="210" r="124" fill="none" stroke="currentColor" opacity=".35" stroke-dasharray="4 7" stroke-width="2"/>
+    <g stroke="#101925" stroke-width="4">
+      <rect x="72" y="130" width="105" height="157" rx="12" transform="rotate(-19 124 208)" fill="currentColor"/>
+      <rect x="147" y="130" width="105" height="157" rx="12" transform="rotate(17 199 208)" fill="#101925" stroke="currentColor"/>
+    </g>
+    <path d="m205 176 21 39-34 30-21-39 34-30Z" fill="currentColor"/>
+  </symbol>
+  <symbol id="map" viewBox="0 0 500 200">
+    <g fill="none" stroke="currentColor">
+      <path opacity=".28" stroke-width="11" d="M-20 92h540M-20 165h540M95-10v220M372-10v220M-20 56l540 68M191-10l-63 220M309-10l-35 220"/>
+      <path stroke-width="3" stroke-linecap="round" d="M250 146s-31-32-31-53a31 31 0 0 1 62 0c0 21-31 53-31 53Z"/>
+      <circle cx="250" cy="91" r="10" stroke-width="3"/>
+    </g>
+  </symbol>
+</svg>
